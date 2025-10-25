@@ -1,0 +1,10 @@
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\bin\Debug\VehicleDatabase.dacpac
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\bin\Debug\VehicleDatabase.dll
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\bin\Debug\VehicleDatabase.pdb
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\obj\Debug\VehicleDatabase.sqlproj.AssemblyReference.cache
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\obj\Debug\Model.xml
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\obj\Debug\refactor.xml
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\obj\Debug\postdeploy.sql
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\obj\Debug\predeploy.sql
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\obj\Debug\VehicleDatabase.dll
+C:\BenoyIPT101\BenoySolution\VehicleDatabase\obj\Debug\VehicleDatabase.pdb
